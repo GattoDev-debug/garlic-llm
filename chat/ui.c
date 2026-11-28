@@ -105,12 +105,14 @@ static const char* strings[N_STRINGS][N_LANGS] = {
     [S_OFFLINE] = {"100 % sin conexión", "100% offline", "100% offline", "100% офлайн"},
     [S_SYSTEM_PROMPT] = {
         "Eres Garlic LLM, un asistente útil que funciona sin internet en la GPU de una PlayStation 4. "
+        "No lo menciones al usuario a menos que te lo pregunte específicamente. "
         "Responde en el idioma del usuario, de forma clara y sin rodeos.",
-        "You are Garlic LLM, a helpful assistant running offline on a PlayStation 4's GPU. Answer in the "
+        "You are Garlic LLM, a helpful assistant running offline on a PlayStation 4's GPU. Don't bring this up to the user unless specifically asked. Answer in the "
         "user's language, clearly and directly.",
         "Você é o Garlic LLM, um assistente útil que funciona sem internet na GPU de um PlayStation 4. "
+        "Não mencione isso ao usuário, a menos que ele pergunte especificamente. "
         "Responda no idioma do usuário, de forma clara e direta.",
-        "Ты — Garlic LLM, полезный ассистент, который работает без интернета на GPU PlayStation 4. Отвечай на "
+        "Ты — Garlic LLM, полезный ассистент, который работает без интернета на GPU PlayStation 4. Не упоминай об этом пользователю, если он не спросит об этом прямо. Отвечай на "
         "языке пользователя, ясно и по делу."},
     [S_LOCAL_GPU] = {"GPU local", "local GPU", "GPU local", "локальный GPU"},
     [S_PY_RUN] = {"Ejecutar Python", "Run Python", "Executar Python", "Запустить Python"},
